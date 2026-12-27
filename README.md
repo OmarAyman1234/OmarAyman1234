@@ -1,8 +1,8 @@
 
-<h1 align="center">Hey 👋, I'm Omar Ayman!</h1>
+<h1 align="center">Hey, I'm Omar Ayman!</h1>
 
 <p align="center">
-  <b>💻 Software Engineer</b> &nbsp; | &nbsp; <b>🚀 Full Stack Developer</b>
+  <b>💻 Software Engineer</b>
 </p>
 
 <hr />
