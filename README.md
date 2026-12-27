@@ -90,11 +90,6 @@
 
 <hr />
 
-### 📊 GitHub Stats
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=omarayman1234&layout=compact&langs_count=8)
-
-<hr />
-
 ### 🌐 Connect with Me
 <div align="center"> 
   <a href="https://www.linkedin.com/in/omaray/" target="_blank"> 
