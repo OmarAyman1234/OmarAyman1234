@@ -17,41 +17,75 @@
 
 ### 🛠 Tech Stack
 
->#### 🚀 Full-Stack Development
-<div align="center"> 
-  <img src="https://skillicons.dev/icons?i=react" height="60" alt="React logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=nodejs" height="60" alt="Node.js logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=express" height="60" alt="Express logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=mongodb" height="60" alt="MongoDB logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=tailwindcss" height="60" alt="TailwindCSS logo" /> 
+>#### ⚙️ Back End
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs" height="60" alt="Node.js logo" title="Node.js" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=express" height="60" alt="Express.js logo" title="Express.js" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=dotnet" height="60" alt=".NET Core logo" title=".NET Core" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=php" height="60" alt="PHP logo" title="PHP" />
+</div>
+
+>#### 🗄️ Databases
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb" height="60" alt="MongoDB logo" title="MongoDB" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="60" alt="MySQL logo" title="MySQL" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="60" alt="SQL Server logo" title="SQL Server" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="60" alt="Oracle logo" title="Oracle" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="60" alt="PostgreSQL logo" title="PostgreSQL" />
+</div>
+
+>#### 🎨 Front End
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react" height="60" alt="React.js logo" title="React.js" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="TypeScript logo" title="TypeScript" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=js" height="60" alt="JavaScript logo" title="JavaScript" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=materialui" height="60" alt="MaterialUI logo" title="MaterialUI" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="TailwindCSS logo" title="TailwindCSS" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=bootstrap" height="60" alt="Bootstrap logo" title="Bootstrap" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=html" height="60" alt="HTML logo" title="HTML" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=css" height="60" alt="CSS logo" title="CSS" />
 </div>
 
 >#### 🖥️ Programming Languages
-<div align="center"> 
-  <img src="https://skillicons.dev/icons?i=js" height="60" alt="JavaScript logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="Python logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=java" height="60" alt="Java logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=cpp" height="60" alt="C++ logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=c" height="60" alt="C logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=cs" height="60" alt="C# logo" /> 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cs" height="60" alt="C# logo" title="C#" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=py" height="60" alt="Python logo" title="Python" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=java" height="60" alt="Java logo" title="Java" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="60" alt="C++ logo" title="C++" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=c" height="60" alt="C logo" title="C" />
 </div>
 
->#### 🔧 Frameworks & Tools
-<div align="center"> 
-  <img src="https://skillicons.dev/icons?i=dotnet" height="60" alt=".NET logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=html" height="60" alt="HTML logo" /> 
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=css" height="60" alt="CSS logo" /> 
+>#### 🔧 Tools & DevOps
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git" height="60" alt="Git logo" title="Git" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=github" height="60" alt="GitHub logo" title="GitHub" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=docker" height="60" alt="Docker logo" title="Docker" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=rabbitmq" height="60" alt="RabbitMQ logo" title="RabbitMQ" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=redis" height="60" alt="Redis logo" title="Redis" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=postman" height="60" alt="Postman logo" title="Postman" />
 </div>
 
 <hr />
