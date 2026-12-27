@@ -8,9 +8,10 @@
 <hr />
 
 ### 📌 Projects  
+- 🔗 [AI-Store](https://github.com/OmarAyman1234/ai-store) - An ecommerce store that has an agent assistant.
+- 🔗 [RAG System](https://github.com/OmarAyman1234/EFG_Internship_AI/tree/main/simple_rag) - A simple RAG system project during my internship at **EFG Holding** guard-railed against prompt injection.
 - 🔗 [Simple Trading System](https://github.com/OmarAyman1234/EFG_InternProj) – Internship full-stack project at **EFG Holding**, built with .NET Core.  
 - 🔗 [Health Club Management System](https://github.com/OmarAyman1234/health-club-management-system) – College project built with **Java**.  
-- 🔗 [Custom To-do App](https://github.com/OmarAyman1234/todo-list) – MERN stack full app (React, Node.js, Express, MongoDB).  
 
 <hr />
 
